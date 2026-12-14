@@ -1,0 +1,15 @@
+{
+  "name": "banking-mysql-server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "run-server.js",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.0",
+    "sqlite3": "^5.1.7"
+  },
+  "scripts": {
+    "start": "node run-server.js"
+  }
+}

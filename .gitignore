@@ -1,0 +1,10 @@
+.runtime/
+**/node_modules/
+account-overview/build/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/

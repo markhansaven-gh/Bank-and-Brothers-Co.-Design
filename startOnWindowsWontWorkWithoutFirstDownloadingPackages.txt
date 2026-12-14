@@ -1,0 +1,6 @@
+Double-click startOnWindows.bat to start the app. It opens at
+http://localhost:3000 and reads the included SQLite database.
+
+For a fresh copy of this project, install Node.js 22 with npm, then run
+`npm ci` in both banking-mysql-server and account-overview before starting.
+The launcher also supports a portable Node.js runtime in .runtime\node.
